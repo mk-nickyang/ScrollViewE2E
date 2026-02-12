@@ -8,8 +8,8 @@ struct ContentView: View {
             Text("Last tapped Button ID: \(lastTappedButtonID)")
                 .accessibilityIdentifier("last-tapped-label")
 
-//            withScrollView
-            noScrollView
+            withScrollView
+//            noScrollView
 //            noButton
         }
         .padding()

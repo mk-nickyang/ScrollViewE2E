@@ -1,10 +1,3 @@
-//
-//  ScrollViewE2EUITestsLaunchTests.swift
-//  ScrollViewE2EUITests
-//
-//  Created by nick yang on 11/2/2026.
-//
-
 import XCTest
 
 final class ScrollViewE2EUITestsLaunchTests: XCTestCase {

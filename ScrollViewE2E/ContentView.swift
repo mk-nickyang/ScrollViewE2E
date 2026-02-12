@@ -1,10 +1,15 @@
 import SwiftUI
 
 struct ContentView: View {
+    @State private var lastTappedButtonID: String = "none"
+
     var body: some View {
         VStack(spacing: 16) {
-            withScrollView
-//            noScrollView
+            Text("Last tapped Button ID: \(lastTappedButtonID)")
+                .accessibilityIdentifier("last-tapped-label")
+
+//            withScrollView
+            noScrollView
 //            noButton
         }
         .padding()
@@ -64,7 +69,7 @@ struct ContentView: View {
 
     private func button(title: String, id: String) -> some View {
         Button(title) {
-            print("runner row ScrollView button tapped: \(title)")
+            lastTappedButtonID = id
         }
         .accessibilityIdentifier(id)
         .buttonStyle(.borderedProminent)

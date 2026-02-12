@@ -35,11 +35,6 @@
 			path = ScrollViewE2E;
 			sourceTree = "<group>";
 		};
-		AEBECFAA2F3C0052001F98F2 /* ScrollViewE2ETests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = ScrollViewE2ETests;
-			sourceTree = "<group>";
-		};
 		AEBECFB42F3C0052001F98F2 /* ScrollViewE2EUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = ScrollViewE2EUITests;
@@ -76,7 +71,6 @@
 			isa = PBXGroup;
 			children = (
 				AEBECF9C2F3C0051001F98F2 /* ScrollViewE2E */,
-				AEBECFAA2F3C0052001F98F2 /* ScrollViewE2ETests */,
 				AEBECFB42F3C0052001F98F2 /* ScrollViewE2EUITests */,
 				AEBECF9B2F3C0051001F98F2 /* Products */,
 			);
@@ -129,9 +123,6 @@
 			);
 			dependencies = (
 				AEBECFA92F3C0052001F98F2 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				AEBECFAA2F3C0052001F98F2 /* ScrollViewE2ETests */,
 			);
 			name = ScrollViewE2ETests;
 			packageProductDependencies = (

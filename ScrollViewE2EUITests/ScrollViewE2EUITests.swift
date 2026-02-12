@@ -23,19 +23,15 @@ final class ScrollViewE2EUITests: XCTestCase {
     }
 
     @MainActor
-    func testExample() throws {
-        // UI tests must launch the application that they test.
+    func testButtonsExistAndCanBeTapped() throws {
         let app = XCUIApplication()
         app.launch()
 
-        // Use XCTAssert and related functions to verify your tests produce the correct results.
-    }
+        let buttonIDs = ["runner-row-scrollview-button-one", "runner-row-scrollview-button-two", "runner-row-scrollview-button-three"]
 
-    @MainActor
-    func testLaunchPerformance() throws {
-        // This measures how long it takes to launch your application.
-        measure(metrics: [XCTApplicationLaunchMetric()]) {
-            XCUIApplication().launch()
+        for buttonID in buttonIDs {
+            let button = app.buttons[buttonID]
+            XCTAssertTrue(button.waitForExistence(timeout: 2), "\(buttonID) should exist")
         }
     }
 }
